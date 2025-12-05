@@ -1,0 +1,7 @@
+POST /auth/login HTTP/1.1
+Host: localhost:4000
+Content-Type: application/json
+Accept: */*
+Connection: close
+
+{"username":"test","password":"password123"}
